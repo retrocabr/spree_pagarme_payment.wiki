@@ -1,3 +1,7 @@
+Essa é uma classe cuja instância é associada a um pagamento de método "Pagar.me", e equivale a uma Transação no sistema do Pagar.me. A cada tentativa de pagamento do comprador, é criado um novo pagamento (`Spree::Payment`) que, por sua vez, terá seu próprio `Spree::PagarmePayment` e sua própria `PagarMe::Transação`.
+
+Essa classe associa um pagamento à Transação do Pagar.me, e armazena informações relevantes da Transação para uso posterior do cliente (como URL do boleto).
+
 Colunas
 ==============================================================
 
