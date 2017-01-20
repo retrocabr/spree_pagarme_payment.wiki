@@ -30,24 +30,24 @@ Métodos das Instâncias
 ### update_state
 - **Retorna:**
  - (boolean) `true` se o pagamento tiver sido atualizado com os dados da Transação com sucesso
-- **Descrição:** ??
+- **Descrição:** obtém o estado atual da Transação e atualiza os dados da instância
 
 ### boleto_expiration_date
 - **Retorna:**
  - (datetime) data de validade do boleto
-- **Descrição:** ??
+- **Descrição:** obtém a data de validade do boleto pelo API
 
 ### within_expiration_date?
 - **Retorna:**
  - (boolean) `true` de o boleto ainda está válido
-- **Descrição:** ??
+- **Descrição:** verifica se o boleto ainda está válido (se existir uma data de validade de boleto e se 3 dias após essa data ainda não tiver passado), se sim, retorna `true`.
 
 ### process! *(checkout = 0)*
 - **Parâmetros:**
  1. **(integer) checkout:** *(deprecado)* variável não está sendo usada
 - **Retorna:**
  - (objeto) `ActiveMerchant::Billing::Response`
-- **Descrição:** ??
+- **Descrição:** processa o pagamento criando uma Transação e executa a cobrança, salvando os dados da resposta na instância.
 
 Métodos Privados das Instâncias
 ==============================================================
